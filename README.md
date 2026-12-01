@@ -48,6 +48,7 @@
 - [Ghostscript](https://ghostscript.com/blog/zugferd.html): Permet de générer la facture en ligne de commande.
 - [Pince](https://www.princexml.com/): Payant & Non opensource. Fonction de haut niveau et notamment convertir un fichier html en pdf.
 - [Mustang Server](https://mustangserver.com/validate/): Permet de valider un document
+- [FacturXDesk](https://facturxdesk.com/fr): Visualiseur, validateur (EN 16931, règles françaises BR-FR, PDF/A-3), export par lot vers Excel & brouillon d'écritures au format FEC 18 colonnes (import comptable) et générateur Factur-X PDF/A-3 exécutés 100 % en local dans le navigateur (sans envoi serveur, RGPD).
 
 ### Library
 
