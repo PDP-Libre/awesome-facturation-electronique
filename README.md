@@ -48,6 +48,7 @@
 - [Ghostscript](https://ghostscript.com/blog/zugferd.html): Permet de générer la facture en ligne de commande.
 - [Pince](https://www.princexml.com/): Payant & Non opensource. Fonction de haut niveau et notamment convertir un fichier html en pdf.
 - [Mustang Server](https://mustangserver.com/validate/): Permet de valider un document
+- [InvoiceOptic](https://invoiceoptic.app/fr/lecteur-factur-x/): Lecteur et validateur XML local dans le navigateur (Factur-X / ZUGFeRD / XRechnung, EN 16931 & FNFE BR-FR via xmllint-wasm et SaxonJS, détection d'écarts PDF↔XML, export FEC/Excel), sans envoi serveur.
 
 ### Library
 
