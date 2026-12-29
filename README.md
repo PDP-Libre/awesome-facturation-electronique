@@ -48,6 +48,7 @@
 - [Ghostscript](https://ghostscript.com/blog/zugferd.html): Permet de générer la facture en ligne de commande.
 - [Pince](https://www.princexml.com/): Payant & Non opensource. Fonction de haut niveau et notamment convertir un fichier html en pdf.
 - [Mustang Server](https://mustangserver.com/validate/): Permet de valider un document
+- [XML Invoice Converter](https://xmlinvoiceconverter.com/fr/validateur-factur-x/): Validateur et convertisseur en ligne pour Factur-X, ZUGFeRD, XRechnung et Peppol BIS (freemium).
 
 ### Library
 
