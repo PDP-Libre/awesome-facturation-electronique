@@ -48,6 +48,7 @@
 - [Ghostscript](https://ghostscript.com/blog/zugferd.html): Permet de générer la facture en ligne de commande.
 - [Pince](https://www.princexml.com/): Payant & Non opensource. Fonction de haut niveau et notamment convertir un fichier html en pdf.
 - [Mustang Server](https://mustangserver.com/validate/): Permet de valider un document
+- [xrechnung-validator-cli](https://github.com/zma-petterzhang/xrechnung-validator-cli) : CLI Python sans dépendance (MIT) et [validateur / générateur PDF Factur-X en ligne](https://invoice.minggela.com/fr-factur-x) pour EN 16931 / Factur-X / XRechnung (offre payante optionnelle pour le traitement par lot).
 
 ### Library
 
